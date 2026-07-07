@@ -1,0 +1,10 @@
+[project]
+name = "rucio-dynamic-throttling"
+version = "0.1.0"
+description = "Daemon/Script to enable dynamically modifying Rucio transfer limits"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "paramiko<5.0.0",
+    "rucio-clients==38.5.5",
+]
